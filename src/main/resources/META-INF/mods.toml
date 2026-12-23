@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[48,)"
+license="MIT"
+
+[[mods]]
+modId="zombienights"
+version="1.4.0"
+displayName="Zombies Apocalypse"
+authors="awgea"
+description='''
+С каждой ночью зомби всё больше. Каждую 10-ю ночь приходит железный зомби
+(в железной броне, в полтора раза больше обычного). Сверху показано, сколько дней прожито.
+Мод нужно ставить и на клиент, и на сервер.
+'''
+
+[[dependencies.zombienights]]
+    modId="forge"
+    mandatory=true
+    versionRange="[48,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.zombienights]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.2,1.21)"
+    ordering="NONE"
+    side="BOTH"

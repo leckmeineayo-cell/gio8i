@@ -1,0 +1,18 @@
+{
+  "horde_music": {
+    "sounds": [
+      {
+        "name": "zombienights:horde_music",
+        "stream": true
+      }
+    ]
+  },
+  "wave_music": {
+    "sounds": [
+      {
+        "name": "zombienights:wave_music",
+        "stream": true
+      }
+    ]
+  }
+}
